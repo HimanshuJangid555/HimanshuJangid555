@@ -1,36 +1,33 @@
-# Hi, I'm Himanshu Sharma (HJ) 👋
+<div align="center">
 
-**Cybersecurity Researcher · Offline-First Systems Architect · Multi-Platform Developer (macOS, Windows, Linux, Android, iOS)**
+# Hi there, I'm Himanshu Sharma (HJ) 👋
+### Security Engineer · Cross-Platform Systems & EdTech Builder · Offline-First Software Architect
 
-I design and build high-performance, privacy-first, **offline-ready software** across AI desktop automation, defensive & offensive cybersecurity platforms, mobile forensics, and developer education.
+Building fast, privacy-first **macOS, Windows, Linux & Mobile** applications in **Python, Swift, Rust, TypeScript, C/C++, and Java** — engineered to work reliably without cloud lock-in.
 
----
-
-## Featured Software & Tools (`HJ`)
-
-| Project | Focus | Platforms & Tech |
-| :--- | :--- | :--- |
-| [**HJ · PREET**](https://github.com/HimanshuJangid555/PREET) | Offline-First AI Desktop Companion, Voice Assistant & Multi-Device Automation | macOS (Apple Silicon & Intel), Windows, Linux, Android APK · Python, Swift, Kotlin |
-| [**HJ SOC Platform**](https://github.com/HimanshuJangid555/HJ-SOC-Platform) | Unified Offline SOC Command Deck (SIEM, EDR/XDR, SOAR, NDR/PCAP, Deception) | macOS DMG · Python, Rust, TypeScript |
-| [**SENTINEX**](https://github.com/HimanshuJangid555/SENTINEX) | Deterministic Security Assessment, SAST, SBOM & Penetration Testing Suite | macOS, Windows, Linux, Android APK |
-| [**MOBILYX**](https://github.com/HimanshuJangid555/MOBILYX) | Mobile Forensics & Compromise Detection Suite | macOS, Windows, Android, iOS |
-| [**DryRun Studio**](https://github.com/HimanshuJangid555/dryrun-studio) | Offline macOS 2-Day DSA Pass & Execution Visualizer | Tauri, Rust, React, TypeScript, SQLite |
-| [**CODEVERSE**](https://github.com/HimanshuJangid555/CODEVERSE) | Offline-First Cross-Platform Programming & DSA Ecosystem | Cross-Platform Desktop & Web |
+</div>
 
 ---
 
-## Core Tech Stack
+### 🚀 Featured Software & Platforms
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+| Project | Domain | Highlights |
+|---|---|---|
+| [**CODEVERSE**](https://github.com/HimanshuJangid555/CODEVERSE) | **EdTech / LMS / Institute OS** | Offline-first 35-course learning ecosystem, 60-min locked exam portal, isolated multi-language sandbox, cryptographically signed `.cvpkg` packages, Owner/Manager/Trainer isolation, Emergency Recovery & 1-click macOS `.dmg` / Windows / Linux / Phone installers |
+| [**HJ-SOC-Platform**](https://github.com/HimanshuJangid555/HJ-SOC-Platform) | **Cybersecurity / Blue Team** | Offline Unified SOC Command Deck (SIEM, EDR/XDR, SOAR, NDR/PCAP, Threat Intel & Deception) with Universal macOS DMG installers |
+| [**SENTINEX**](https://github.com/HimanshuJangid555/SENTINEX) | **AppSec / Pentesting** | Deterministic vulnerability scanner, SAST & SBOM security suite for macOS, Windows, Linux & Android |
+| [**MOBILYX**](https://github.com/HimanshuJangid555/MOBILYX) | **Mobile Forensics (DFIR)** | Android & iOS compromise detection and forensic analysis suite |
+| [**DryRun Studio**](https://github.com/HimanshuJangid555/dryrun-studio) | **Algorithms & DSA** | Tauri + Rust + React desktop DSA practice & visualization app |
+| [**MAC-FORENSIC**](https://github.com/HimanshuJangid555/MAC-FORENSIC) | **macOS DFIR** | Python macOS digital forensics & artifact acquisition toolkit |
 
 ---
 
-### Quick Install — Latest HJ · PREET (`v2.0.0`)
-- Browse direct installers on [**HJ · PREET Releases**](https://github.com/HimanshuJangid555/PREET/releases/latest)
+### 🛠️ Core Technologies
+- **Languages:** Python, C, C++, Java, Swift, TypeScript, JavaScript, Rust, SQL, Bash, PowerShell
+- **Focus Areas:** Offline-First Desktop & Mobile Architecture, Cryptographic Package Verification (`PBKDF2`, `HMAC-SHA256`, `AES`), Digital Forensics & SOC Engineering, LMS & Assessment Systems
+
+<div align="center">
+
+⭐ **Star the repositories you find useful!** · Check [CODEVERSE Releases](https://github.com/HimanshuJangid555/CODEVERSE/releases/latest) for 1-click installers.
+
+</div>
